@@ -129,6 +129,22 @@ Certifique-se que a API backend está rodando em http://localhost:3000 antes de 
 
 🚀 Execução Docker
 
-# Rode o frontend
+# Build criar imagem
+
+docker build -t frontend-compra-coletiva .
+
+# Rodar o frontend
 
 docker run -d --name frontend-compra-coletiva -p 5173:5173 -e VITE_API_URL=http://localhost:3000/api frontend-compra-coletiva
+
+# Acessar a aplicação
+
+Frontend: http://localhost:5173
+
+API: http://localhost:3000
+
+Swagger: http://localhost:3000/api-docs
+
+# Parar o frontend
+
+docker stop frontend-compra-coletiva
